@@ -19,6 +19,8 @@
 
 ## Projectos Destacados
 
+- 🌉 **[Puente](https://www.npmjs.com/package/puente)** - Un panel de control centralizado y autogestionado para Cloudflare Tunnels en todos tus equipos.
+- 💸 **[Ample](https://www.npmjs.com/package/@pauldvlp/ample)** - *aka @pauldvlp/ample*, Una aplicación de finanzas personales instalable que se ejcuta localmente.
 - ⚡ **[@pauldvlp/vp-templates](https://github.com/pauldvlp/vp-templates)** - Una colección de plantillas para proyectos de [VitePlus](https://viteplus.dev/)
 - 💒 **[Amooores](https://amooores.vercel.app)** - Un proyecto enfocado en elaborar invitaciones de boda.
 - 💎 **[NunuLove Store](https://nunulove.vercel.app)** - Una tienda/catalogo en línea para [Nunu Love](https://instagram.com/nunu_love.hn).
@@ -43,6 +45,8 @@
 
 ## Que estoy haciendo ahora
 
+- **Contribuyendo a proyectos Open Source** - Actualmente estoy contribuyendo a proyectos de código abierto, principalmente en el ecosistema de JavaScript y TypeScript:
+  - [**ng-primitives**](https://github.com/ng-primitives/ng-primitives)
 - **Aprendiendo a usar la IA** - Aprendiendo y construyendo aplicaciones con agentes de IA, principalmente con Claude de Anthropic
 - **Implementando IA en mi trabajo** - Integrando los agentes de IA en mi flujo de trabajo diario para acelerar el desarrollo y la resolución de problemas en la empresa que trabajo.
 
