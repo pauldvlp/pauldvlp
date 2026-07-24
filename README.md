@@ -46,7 +46,7 @@
 ## Que estoy haciendo ahora
 
 - **Contribuyendo a proyectos Open Source** - Actualmente estoy contribuyendo a proyectos de código abierto, principalmente en el ecosistema de JavaScript y TypeScript:
-  - [**ng-primitives**](https://github.com/ng-primitives/ng-primitives)
+  - [**ng-primitives**](https://github.com/ng-primitives/ng-primitives/commits?author=pauldvlp)
 - **Aprendiendo a usar la IA** - Aprendiendo y construyendo aplicaciones con agentes de IA, principalmente con Claude de Anthropic
 - **Implementando IA en mi trabajo** - Integrando los agentes de IA en mi flujo de trabajo diario para acelerar el desarrollo y la resolución de problemas en la empresa que trabajo.
 
